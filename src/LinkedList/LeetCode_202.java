@@ -1,4 +1,8 @@
-    //https://leetcode.com/problems/happy-number/
+package LinkedList;
+
+public class LeetCode_202{
+
+//https://leetcode.com/problems/happy-number/
     public boolean isHappy(int n) {
         int slow = n;
         int fast = n;
@@ -25,4 +29,4 @@
         }
 
         return ans;
-    }
+    }}

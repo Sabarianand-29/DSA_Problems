@@ -1,4 +1,7 @@
- // https://leetcode.com/problems/reverse-linked-list-ii/description/
+package LinkedList;
+
+// https://leetcode.com/problems/reverse-linked-list-ii/description/
+public class LeetCode_92{
  public ListNode reverseBetween(ListNode head, int left, int right) {
         if(left==right){
             return head;
@@ -33,4 +36,4 @@
 
         newEnd.next = pres;
         return head;
-    }
+    }}

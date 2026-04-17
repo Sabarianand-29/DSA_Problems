@@ -1,3 +1,6 @@
+package LinkedList;
+
+public class LeetCode_206{
 //https://leetcode.com/problems/reverse-linked-list/
 public ListNode reverseList(ListNode head) {
         if(head==null || head.next==null){
@@ -18,4 +21,4 @@ public ListNode reverseList(ListNode head) {
 
         return prev;
         
-    }
+    }}

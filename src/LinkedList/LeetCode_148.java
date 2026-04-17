@@ -1,4 +1,7 @@
-//https://leetcode.com/problems/sort-list/
+package LinkedList;
+
+// https://leetcode.com/problems/sort-list/
+public class LeetCode_148{
 public ListNode sortList(ListNode head) {
         if(head==null || head.next==null){
             return head;
@@ -44,4 +47,4 @@ public ListNode sortList(ListNode head) {
 
         tail.next = (list1!=null)?list1:list2;
         return dummyhead.next;
-    }
+    }}
